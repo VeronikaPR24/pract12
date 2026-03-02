@@ -1,6 +1,7 @@
 ﻿using pr12.Services;
 using System;
 using System.Collections.Generic;
+using System.Collections.ObjectModel;
 using System.Linq;
 using System.Text;
 using System.Text.RegularExpressions;
@@ -23,22 +24,42 @@ namespace pr12.Pages
     public partial class MainPage : Page
     {
         public UsersService service { get; set; } = new();
+        public User? user { get; set; }
 
-        public User? user { get; set; } = null;
         public MainPage()
         {
             InitializeComponent();
-            DataContext = this;
         }
 
-        private void Remake(object sender, RoutedEventArgs e)
+        private void RoleFilter_SelectionChanged(object sender, SelectionChangedEventArgs e)
         {
-            if (user == null)
+            if (RoleFilterComboBox.SelectedItem is ComboBoxItem selectedItem)
             {
-                MessageBox.Show("Выберите пользователя для редактирования!");
-                return;
+                string tag = selectedItem.Tag.ToString();
+                if (tag == "0")
+                {
+                    service.GetAll();
+                }
+                else
+                {
+                    string roleName = selectedItem.Content.ToString();
+                    var allUsers = service.GetAllWithFilter();
+                    service.Users.Clear();
+
+                    foreach (var user in allUsers)
+                    {
+                        if (user.Role?.Title == roleName)
+                        {
+                            service.Users.Add(user);
+                        }
+                    }
+                }
             }
-            NavigationService.Navigate(new RedactPage(user));
+        }
+
+        private void ClearFilter(object sender, RoutedEventArgs e)
+        {
+            RoleFilterComboBox.SelectedIndex = 0;
         }
 
         private void Add(object sender, RoutedEventArgs e)
@@ -46,17 +67,32 @@ namespace pr12.Pages
             NavigationService.Navigate(new RedactPage());
         }
 
+        private void Remake(object sender, RoutedEventArgs e)
+        {
+            if (user == null)
+            {
+                MessageBox.Show("Выберите пользователя");
+                return;
+            }
+            NavigationService.Navigate(new RedactPage(user));
+        }
+
         private void Remove(object sender, RoutedEventArgs e)
         {
             if (user == null)
             {
-                MessageBox.Show("Выберите запись!");
+                MessageBox.Show("Выберите пользователя");
                 return;
             }
-            if (MessageBox.Show($"Вы действительно хотите удалить запись {user.Name}?", "Удалить?", MessageBoxButton.YesNo) == MessageBoxResult.Yes)
+
+            if (MessageBox.Show($"Удалить {user.Name}?", "Подтверждение", MessageBoxButton.YesNo) == MessageBoxResult.Yes)
             {
                 service.Remove(user);
-                user = null;
+
+                if (RoleFilterComboBox.SelectedIndex > 0)
+                {
+                    RoleFilter_SelectionChanged(null, null);
+                }
             }
         }
     }

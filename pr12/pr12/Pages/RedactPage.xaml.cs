@@ -23,32 +23,59 @@ namespace pr12.Pages
     public partial class RedactPage : Page
     {
         private UsersService _service = new();
+        public RolesService _roleService { get; set; } = new();
         public User _user { get; set; }
         private bool isEdit = false;
 
         public RedactPage(User? editUser = null)
         {
             InitializeComponent();
-
             if (editUser != null)
             {
                 _user = editUser;
                 isEdit = true;
-                PasswordPanel.Visibility = Visibility.Collapsed;
-                LoginBox.Text = _user.Login;
-                NameBox.Text = _user.Name;
-                EmailBox.Text = _user.Email;
-                DatePicker.SelectedDate = _user.CreatedAt;
             }
             else
             {
                 _user = new User();
-                _user.CreatedAt = DateTime.Now;
-                PasswordPanel.Visibility = Visibility.Visible;
-                DatePicker.SelectedDate = _user.CreatedAt;
+                isEdit = false;
             }
 
+            if (_user.Profile == null)
+                _user.Profile = new UserProfile();
+
             DataContext = this;
+            LoadUserData();
+        }
+
+        private void LoadUserData()
+        {
+            LoginBox.Text = _user.Login;
+            NameBox.Text = _user.Name;
+            EmailBox.Text = _user.Email;
+            DatePicker.SelectedDate = _user.CreatedAt;
+
+            if (_user.Profile != null)
+            {
+                AvatarUrlBox.Text = _user.Profile.AvatarUrl ?? "";
+                PhoneBox.Text = _user.Profile.Phone ?? "";
+                BioBox.Text = _user.Profile.Bio ?? "";
+
+                if (_user.Profile.Birthday != null && _user.Profile.Birthday != DateTime.MinValue)
+                    BirthdayPicker.SelectedDate = _user.Profile.Birthday;
+            }
+
+            if (_user.Role != null && RoleCombo.ItemsSource != null)
+            {
+                foreach (var item in RoleCombo.Items)
+                {
+                    if (item is Role role && role.Id == _user.Role.Id)
+                    {
+                        RoleCombo.SelectedItem = item;
+                        break;
+                    }
+                }
+            }
         }
 
         private void save(object sender, RoutedEventArgs e)
@@ -58,6 +85,22 @@ namespace pr12.Pages
             _user.Name = NameBox.Text;
             _user.Email = EmailBox.Text;
             _user.CreatedAt = DatePicker.SelectedDate ?? DateTime.Now;
+
+            if (_user.Profile == null)
+                _user.Profile = new UserProfile();
+
+            _user.Profile.AvatarUrl = AvatarUrlBox.Text;
+            _user.Profile.Phone = PhoneBox.Text;
+            _user.Profile.Bio = BioBox.Text;
+
+            if (BirthdayPicker.SelectedDate.HasValue)
+                _user.Profile.Birthday = BirthdayPicker.SelectedDate.Value;
+
+            if (RoleCombo.SelectedItem is Role selectedRole)
+            {
+                _user.Role = selectedRole;
+                _user.RoleId = selectedRole.Id;
+            }
 
             if (!isEdit)
             {
@@ -185,12 +228,12 @@ namespace pr12.Pages
                 if (isEdit)
                 {
                     _service.Commit();
-                    MessageBox.Show("Данные обновлены!", "Успех");
+                    MessageBox.Show("Данные обновлены", "Успех");
                 }
                 else
                 {
                     _service.Add(_user);
-                    MessageBox.Show("Пользователь добавлен!", "Успех");
+                    MessageBox.Show("Пользователь добавлен", "Успех");
                 }
 
                 NavigationService.GoBack();
@@ -208,6 +251,10 @@ namespace pr12.Pages
 
         private void PasswordBox_PasswordChanged(object sender, RoutedEventArgs e)
         {
+            if (!isEdit && sender is PasswordBox passwordBox)
+            {
+                _user.Password = passwordBox.Password;
+            }
         }
 
         private void ClearAllErrors()
@@ -221,9 +268,14 @@ namespace pr12.Pages
 
         private void ShowError(Control control, TextBlock errorBlock, string message)
         {
-            control.BorderBrush = Brushes.Red;
-            errorBlock.Text = message;
-            errorBlock.Visibility = Visibility.Visible;
+            if (control != null)
+                control.BorderBrush = System.Windows.Media.Brushes.Red;
+
+            if (errorBlock != null)
+            {
+                errorBlock.Text = message;
+                errorBlock.Visibility = Visibility.Visible;
+            }
         }
     }
 }

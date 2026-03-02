@@ -10,37 +10,19 @@
       Title="MainPage">
 
     <Page.Resources>
-        <SolidColorBrush x:Key="PrimaryBrush" Color="Gray"/>
-        <SolidColorBrush x:Key="PrimaryDarkBrush" Color="Black"/>
-
         <Style TargetType="Button">
             <Setter Property="Background" Value="Gray"/>
             <Setter Property="Foreground" Value="White"/>
             <Setter Property="Height" Value="35"/>
             <Setter Property="Width" Value="100"/>
-            <Setter Property="FontSize" Value="13"/>
-            <Setter Property="BorderThickness" Value="0"/>
             <Setter Property="Margin" Value="5"/>
-        </Style>
-
-        <Style TargetType="ListView">
-            <Setter Property="Background" Value="White"/>
-            <Setter Property="BorderThickness" Value="1"/>
-            <Setter Property="BorderBrush" Value="AliceBlue"/>
-            <Setter Property="Margin" Value="10"/>
-        </Style>
-
-        <Style TargetType="ListViewItem">
-            <Setter Property="Padding" Value="10"/>
-            <Setter Property="BorderThickness" Value="0,0,0,1"/>
-            <Setter Property="BorderBrush" Value="AliceBlue"/>
         </Style>
     </Page.Resources>
 
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="55"/>
-            <RowDefinition/>
+            <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
 
         <StackPanel Orientation="Horizontal" Margin="5">
@@ -49,18 +31,40 @@
             <Button Click="Remove">Удалить</Button>
         </StackPanel>
 
-        <ListView Grid.Row="1" ItemsSource="{Binding service.Users}" SelectedItem="{Binding user}">
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="5" HorizontalAlignment="Right">
+            <ComboBox x:Name="RoleFilterComboBox" SelectionChanged="RoleFilter_SelectionChanged" Width="200" Height="30">
+                <ComboBoxItem Content="Пользователь" Tag="1"/>
+                <ComboBoxItem Content="Менеджер" Tag="2"/>
+                <ComboBoxItem Content="Администратор" Tag="3"/>
+            </ComboBox>
+        </StackPanel>
+
+        <ListView Grid.Row="1" ItemsSource="{Binding service.Users}" SelectedItem="{Binding user}" MouseDoubleClick="Remake">
             <ListView.ItemTemplate>
                 <DataTemplate>
-                    <StackPanel>
-                        <StackPanel>
-                            <TextBlock Text="{Binding Login}"/>
-                            <TextBlock Text="{Binding Name}"/>
-                            <TextBlock Text="{Binding Email}"/>
-                            <TextBlock Text="{Binding Password}"/>
-                            <TextBlock Text="{Binding CreatedAt, StringFormat={}{0:dd.MM.yyyy}}"/>
-                        </StackPanel>
-                    </StackPanel>
+                    <Border BorderBrush="LightGray" BorderThickness="0,0,0,1" Padding="10">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="Auto"/>
+                            </Grid.ColumnDefinitions>
+
+                            <StackPanel Grid.Column="0" Margin="0,0,10,0">
+                                <TextBlock Text="{Binding Login}"/>
+                                <TextBlock Text="{Binding Name}"/>
+                                <TextBlock Text="{Binding Email}"/>
+                                <TextBlock Text="{Binding Role.Title}"/>
+                                <TextBlock Text="{Binding CreatedAt, StringFormat='Дата: {0:dd.MM.yyyy}'}"/>
+                                <TextBlock Text="{Binding Profile.Phone, StringFormat='Телефон: {0:### ### ## ##}'}"/>
+                                <TextBlock Text="{Binding Profile.Birthday, StringFormat='Дата рождения: {0:dd.MM.yyyy}'}"/>
+                                <TextBlock Text="{Binding Profile.Bio}"/>
+                            </StackPanel>
+
+                            <StackPanel Grid.Column="1">
+                                <Image Source="{Binding Profile.AvatarUrl}" Width="200" Height="150"/>
+                            </StackPanel>
+                        </Grid>
+                    </Border>
                 </DataTemplate>
             </ListView.ItemTemplate>
         </ListView>

@@ -1,42 +1,30 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\",
+  "WorkspaceRootPath": "D:\\\u0422\u0420\u041F\u041E\\pr13\\pr12\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|d:\\\u0442\u0440\u043F\u043E\\pr12\\pr12\\pr12\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|solutionrelative:pr12\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|d:\\\u0442\u0440\u043F\u043E\\pr12\\pr12\\pr12\\pages\\redactpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|d:\\\u0442\u0440\u043F\u043E\\pr13\\pr12\\pr12\\pages\\redactpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|solutionrelative:pr12\\pages\\redactpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|d:\\\u0442\u0440\u043F\u043E\\pr12\\pr12\\pr12\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|solutionrelative:pr12\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|d:\\\u0442\u0440\u043F\u043E\\pr12\\pr12\\pr12\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|solutionrelative:pr12\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|d:\\\u0442\u0440\u043F\u043E\\pr12\\pr12\\pr12\\pages\\redactpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|solutionrelative:pr12\\pages\\redactpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|d:\\\u0442\u0440\u043F\u043E\\pr12\\pr12\\pr12\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|solutionrelative:pr12\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|d:\\\u0442\u0440\u043F\u043E\\pr12\\pr12\\pr12\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|solutionrelative:pr12\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|d:\\\u0442\u0440\u043F\u043E\\pr12\\pr12\\pr12\\services\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|d:\\\u0442\u0440\u043F\u043E\\pr13\\pr12\\pr12\\services\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|solutionrelative:pr12\\services\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|d:\\\u0442\u0440\u043F\u043E\\pr12\\pr12\\pr12\\services\\basedbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|solutionrelative:pr12\\services\\basedbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|d:\\\u0442\u0440\u043F\u043E\\pr13\\pr12\\pr12\\pages\\redactpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|solutionrelative:pr12\\pages\\redactpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|d:\\\u0442\u0440\u043F\u043E\\pr13\\pr12\\pr12\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|solutionrelative:pr12\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|d:\\\u0442\u0440\u043F\u043E\\pr13\\pr12\\pr12\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|solutionrelative:pr12\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|d:\\\u0442\u0440\u043F\u043E\\pr13\\pr12\\pr12\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{465AA299-8574-4BA2-8D2C-48549F38F3DC}|pr12\\pr12.csproj|solutionrelative:pr12\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,41 +34,53 @@
       "DocumentGroups": [
         {
           "DockedWidth": 198,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr13\\pr12\\pr12\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "pr12\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr13\\pr12\\pr12\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "pr12\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T09:23:18.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr13\\pr12\\pr12\\Pages\\MainPage.xaml",
+              "RelativeDocumentMoniker": "pr12\\Pages\\MainPage.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr13\\pr12\\pr12\\Pages\\MainPage.xaml",
+              "RelativeToolTip": "pr12\\Pages\\MainPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-01T15:45:59.755Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "MainPage.xaml.cs",
-              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\pr12\\Pages\\MainPage.xaml.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr13\\pr12\\pr12\\Pages\\MainPage.xaml.cs",
               "RelativeDocumentMoniker": "pr12\\Pages\\MainPage.xaml.cs",
-              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\pr12\\Pages\\MainPage.xaml.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr13\\pr12\\pr12\\Pages\\MainPage.xaml.cs",
               "RelativeToolTip": "pr12\\Pages\\MainPage.xaml.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAADcAAABkAAAAAAAAAA==",
+              "ViewState": "AgIAACMAAAAAAAAAAAAQwDgAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-24T11:07:54.329Z",
+              "WhenOpened": "2026-03-01T15:56:39.407Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\pr12\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "pr12\\Data\\AppDbContext.cs",
-              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\pr12\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "pr12\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T14:25:20.158Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "RedactPage.xaml",
-              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\pr12\\Pages\\RedactPage.xaml",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr13\\pr12\\pr12\\Pages\\RedactPage.xaml",
               "RelativeDocumentMoniker": "pr12\\Pages\\RedactPage.xaml",
-              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\pr12\\Pages\\RedactPage.xaml",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr13\\pr12\\pr12\\Pages\\RedactPage.xaml",
               "RelativeToolTip": "pr12\\Pages\\RedactPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-02-24T11:15:55.319Z",
@@ -89,78 +89,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "User.cs",
-              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\pr12\\User.cs",
-              "RelativeDocumentMoniker": "pr12\\User.cs",
-              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\pr12\\User.cs",
-              "RelativeToolTip": "pr12\\User.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T16:38:50.004Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ObservableObject.cs",
-              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\pr12\\ObservableObject.cs",
-              "RelativeDocumentMoniker": "pr12\\ObservableObject.cs",
-              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\pr12\\ObservableObject.cs",
-              "RelativeToolTip": "pr12\\ObservableObject.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-24T12:23:25.344Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "MainPage.xaml",
-              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\pr12\\Pages\\MainPage.xaml",
-              "RelativeDocumentMoniker": "pr12\\Pages\\MainPage.xaml",
-              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\pr12\\Pages\\MainPage.xaml",
-              "RelativeToolTip": "pr12\\Pages\\MainPage.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-24T12:23:46.044Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "RedactPage.xaml.cs",
-              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\pr12\\Pages\\RedactPage.xaml.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr13\\pr12\\pr12\\Pages\\RedactPage.xaml.cs",
               "RelativeDocumentMoniker": "pr12\\Pages\\RedactPage.xaml.cs",
-              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\pr12\\Pages\\RedactPage.xaml.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr13\\pr12\\pr12\\Pages\\RedactPage.xaml.cs",
               "RelativeToolTip": "pr12\\Pages\\RedactPage.xaml.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAYwFcAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOYAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-24T11:16:49.094Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 1,
               "Title": "UsersService.cs",
-              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\pr12\\Services\\UsersService.cs",
+              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr13\\pr12\\pr12\\Services\\UsersService.cs",
               "RelativeDocumentMoniker": "pr12\\Services\\UsersService.cs",
-              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\pr12\\Services\\UsersService.cs",
+              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr13\\pr12\\pr12\\Services\\UsersService.cs",
               "RelativeToolTip": "pr12\\Services\\UsersService.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAADoAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-23T16:37:14.268Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "BaseDbService.cs",
-              "DocumentMoniker": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\pr12\\Services\\BaseDbService.cs",
-              "RelativeDocumentMoniker": "pr12\\Services\\BaseDbService.cs",
-              "ToolTip": "D:\\\u0422\u0420\u041F\u041E\\pr12\\pr12\\pr12\\Services\\BaseDbService.cs",
-              "RelativeToolTip": "pr12\\Services\\BaseDbService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T16:31:29.23Z",
               "EditorCaption": ""
             }
           ]

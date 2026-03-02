@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\ТРПО\\pr12\\pr12\\pr12\\pr12.csproj": {}
+    "D:\\ТРПО\\pr13\\pr12\\pr12\\pr12.csproj": {}
   },
   "projects": {
-    "D:\\ТРПО\\pr12\\pr12\\pr12\\pr12.csproj": {
+    "D:\\ТРПО\\pr13\\pr12\\pr12\\pr12.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\ТРПО\\pr12\\pr12\\pr12\\pr12.csproj",
+        "projectUniqueName": "D:\\ТРПО\\pr13\\pr12\\pr12\\pr12.csproj",
         "projectName": "pr12",
-        "projectPath": "D:\\ТРПО\\pr12\\pr12\\pr12\\pr12.csproj",
+        "projectPath": "D:\\ТРПО\\pr13\\pr12\\pr12\\pr12.csproj",
         "packagesPath": "C:\\Users\\konfetkakrasotka\\.nuget\\packages\\",
-        "outputPath": "D:\\ТРПО\\pr12\\pr12\\pr12\\obj\\",
+        "outputPath": "D:\\ТРПО\\pr13\\pr12\\pr12\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\konfetkakrasotka\\AppData\\Roaming\\NuGet\\NuGet.Config",

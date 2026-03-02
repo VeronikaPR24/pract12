@@ -12,83 +12,103 @@
     <Page.Resources>
         <Style x:Key="ErrorTextBlock" TargetType="TextBlock">
             <Setter Property="Foreground" Value="Red"/>
-            <Setter Property="FontSize" Value="11"/>
             <Setter Property="Margin" Value="0,2,0,10"/>
         </Style>
 
-        <SolidColorBrush x:Key="PrimaryBrush" Color="Gray"/>
-        <SolidColorBrush x:Key="PrimaryDarkBrush" Color="Black"/>
-
         <Style TargetType="Button">
-            <Setter Property="Background" Value="Gray"/>
+            <Setter Property="Background" Value="Green"/>
             <Setter Property="Foreground" Value="White"/>
             <Setter Property="Height" Value="35"/>
-            <Setter Property="Width" Value="200"/>
-            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Width" Value="100"/>
             <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Margin" Value="5"/>
         </Style>
 
         <Style TargetType="TextBox">
-            <Setter Property="Height" Value="35"/>
-            <Setter Property="Padding" Value="8"/>
-            <Setter Property="FontSize" Value="13"/>
-            <Setter Property="BorderBrush" Value="AliceBlue"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="Margin" Value="0,0,0,10"/>
             <Setter Property="BorderThickness" Value="1"/>
         </Style>
 
         <Style TargetType="PasswordBox">
-            <Setter Property="Height" Value="35"/>
-            <Setter Property="Padding" Value="8"/>
-            <Setter Property="FontSize" Value="13"/>
-            <Setter Property="BorderBrush" Value="AliceBlue"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="Margin" Value="0,0,0,10"/>
             <Setter Property="BorderThickness" Value="1"/>
         </Style>
 
         <Style TargetType="DatePicker">
-            <Setter Property="Height" Value="35"/>
-            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="Margin" Value="0,0,0,10"/>
         </Style>
 
         <Style TargetType="Label">
             <Setter Property="FontSize" Value="13"/>
-            <Setter Property="Foreground" Value="Gray"/>
-            <Setter Property="Padding" Value="0,5,0,2"/>
+            <Setter Property="Foreground" Value="Black"/>
+        </Style>
+
+        <Style TargetType="ComboBox">
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="Margin" Value="0,0,0,10"/>
+        </Style>
+
+        <Style TargetType="Border" x:Key="SectionBorder">
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Margin" Value="0,10,0,0"/>
         </Style>
     </Page.Resources>
 
-    <Grid Margin="30" Width="400" VerticalAlignment="Center">
-        <Grid.RowDefinitions>
-            <RowDefinition Height="Auto"/>
-            <RowDefinition Height="Auto"/>
-        </Grid.RowDefinitions>
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+        <Grid Margin="20" Width="600" HorizontalAlignment="Center">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
 
-        <StackPanel Grid.Row="0">
-            <Label Content="Логин" FontWeight="Bold" Margin="0,0,0,5"/>
-            <TextBox x:Name="LoginBox" Text="{Binding _user.Login, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,0,2"/>
-            <TextBlock x:Name="LoginError" Style="{StaticResource ErrorTextBlock}" Visibility="Collapsed"/>
+            <StackPanel Grid.Row="0">
+                <StackPanel>
+                    <Label Content="Логин"/>
+                    <TextBox x:Name="LoginBox" Text="{Binding _user.Login, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                    <TextBlock x:Name="LoginError" Style="{StaticResource ErrorTextBlock}" Visibility="Collapsed"/>
 
-            <Label Content="Имя" FontWeight="Bold" Margin="0,10,0,5"/>
-            <TextBox x:Name="NameBox" Text="{Binding _user.Name, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,0,2"/>
-            <TextBlock x:Name="NameError" Style="{StaticResource ErrorTextBlock}" Visibility="Collapsed"/>
+                    <Label Content="Имя"/>
+                    <TextBox x:Name="NameBox" Text="{Binding _user.Name, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                    <TextBlock x:Name="NameError" Style="{StaticResource ErrorTextBlock}" Visibility="Collapsed"/>
 
-            <Label Content="Email" FontWeight="Bold" Margin="0,10,0,5"/>
-            <TextBox x:Name="EmailBox" Text="{Binding _user.Email, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Margin="0,0,0,2"/>
-            <TextBlock x:Name="EmailError" Style="{StaticResource ErrorTextBlock}" Visibility="Collapsed"/>
+                    <Label Content="Email"/>
+                    <TextBox x:Name="EmailBox" Text="{Binding _user.Email, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                    <TextBlock x:Name="EmailError" Style="{StaticResource ErrorTextBlock}" Visibility="Collapsed"/>
 
-            <StackPanel x:Name="PasswordPanel">
-                <Label Content="Пароль" FontWeight="Bold" Margin="0,10,0,5"/>
-                <PasswordBox x:Name="PasswordBox" PasswordChanged="PasswordBox_PasswordChanged" Margin="0,0,0,2"/>
-                <TextBlock x:Name="PasswordError" Style="{StaticResource ErrorTextBlock}" Visibility="Collapsed"/>
+                    <StackPanel x:Name="PasswordPanel">
+                        <Label Content="Пароль"/>
+                        <PasswordBox x:Name="PasswordBox" PasswordChanged="PasswordBox_PasswordChanged"/>
+                        <TextBlock x:Name="PasswordError" Style="{StaticResource ErrorTextBlock}" Visibility="Collapsed"/>
+                    </StackPanel>
+
+                    <Label Content="Выберите роль"/>
+                    <ComboBox x:Name="RoleCombo" ItemsSource="{Binding _roleService.Roles}" DisplayMemberPath="Title" SelectedItem="{Binding _user.Role}" Height="30"/>
+
+                    <Label Content="Дата создания"/>
+                    <DatePicker x:Name="DatePicker" SelectedDate="{Binding _user.CreatedAt, Mode=TwoWay}"/>
+                    <TextBlock x:Name="DateError" Style="{StaticResource ErrorTextBlock}" Visibility="Collapsed"/>
+
+                    <Label Content="URL аватара"/>
+                    <TextBox x:Name="AvatarUrlBox" Text="{Binding _user.Profile.AvatarUrl}"/>
+
+                    <Label Content="Телефон"/>
+                    <TextBox x:Name="PhoneBox" Text="{Binding _user.Profile.Phone}"/>
+
+                    <Label Content="Дата рождения"/>
+                    <DatePicker x:Name="BirthdayPicker" SelectedDate="{Binding _user.Profile.Birthday}"/>
+
+                    <Label Content="О себе"/>
+                    <TextBox x:Name="BioBox" Text="{Binding _user.Profile.Bio}" Height="80"/>
+                </StackPanel>
             </StackPanel>
 
-            <Label Content="Дата создания" FontWeight="Bold" Margin="0,10,0,5"/>
-            <DatePicker x:Name="DatePicker" SelectedDate="{Binding _user.CreatedAt, Mode=TwoWay}" Margin="0,0,0,2"/>
-            <TextBlock x:Name="DateError" Style="{StaticResource ErrorTextBlock}" Visibility="Collapsed"/>
-        </StackPanel>
-
-        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,30,0,0">
-            <Button Content="Отмена" Click="back" Margin="0,0,10,0" Width="200" Height="35"/>
-            <Button Content="Сохранить" Click="save" Width="200"/>
-        </StackPanel>
-    </Grid>
+            <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,20,0,0">
+                <Button Content="Отмена" Click="back"/>
+                <Button Content="Сохранить" Click="save"/>
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
 </Page>
